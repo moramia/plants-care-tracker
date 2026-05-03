@@ -1,0 +1,60 @@
+.input-container {
+    margin-bottom: 1.5rem;
+}
+
+.input-label {
+    display: block;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #374151;
+    margin-bottom: 0.5rem;
+}
+
+.input-field {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    font-size: 1rem;
+    border: 1px solid #D1D5DB;
+    border-radius: 0.5rem;
+    background-color: white;
+    transition: all 0.2s ease-in-out;
+}
+
+.input-field:hover {
+    border-color: #9CA3AF;
+}
+
+.input-field:focus {
+    outline: none;
+    border-color: #3B82F6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.input-field.error {
+    border-color: #EF4444;
+}
+
+.input-field.error:focus {
+    border-color: #EF4444;
+    box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.1);
+}
+
+.input-field:disabled {
+    background-color: #F9FAFB;
+    cursor: not-allowed;
+    color: #6B7280;
+}
+
+.input-error {
+    display: flex;
+    align-items: center;
+    margin-top: 0.5rem;
+    font-size: 0.875rem;
+    color: #EF4444;
+}
+
+.input-error-icon {
+    width: 1rem;
+    height: 1rem;
+    margin-right: 0.25rem;
+} 

@@ -1,0 +1,75 @@
+@import '../../../styles/variables.css';
+
+.layout {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: #f9fafb;
+    padding-bottom: 72px;
+}
+
+
+.search-button {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: none;
+    border: none;
+    color: #6b7280;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.search-button:hover {
+    color: #4CAF50;
+}
+
+.main {
+    flex: 1;
+    overflow-y: auto;
+}
+
+.navigation {
+    display: flex;
+    justify-content: space-around;
+    padding: 8px 0;
+    background-color: white;
+    box-shadow: 0 -1px 2px rgba(0, 0, 0, 0.05);
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 10;
+    height: 72px;
+}
+
+.nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    padding: 8px 16px;
+    background: none;
+    border: none;
+    color: #6b7280;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.nav-item i {
+    font-size: 24px;
+}
+
+.nav-item span {
+    font-size: 12px;
+}
+
+.nav-item:hover {
+    color: #4CAF50;
+}
+
+.nav-item.active {
+    color: #4CAF50;
+} 

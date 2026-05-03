@@ -1,0 +1,19 @@
+{
+  "users": [
+    {
+      "id": "c0bf905c-24fc-4d38-a0cd-0d1bc60a3c87",
+      "email": "test@example.ru",
+      "password": "123456",
+      "firstName": "Степан",
+      "lastName": "Степанов",
+      "stats": {
+        "totalPlants": 0,
+        "healthyPlants": 0,
+        "needsAttention": 0,
+        "completedTasks": 0
+      },
+      "phone": "9991234567",
+      "location": "Москва"
+    }
+  ]
+}

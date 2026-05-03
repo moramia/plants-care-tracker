@@ -1,0 +1,60 @@
+:root {
+    /* Основные цвета */
+    --primary-color: #4CAF50;
+    --primary-color-light: rgba(76, 175, 80, 0.1);
+    --primary-color-dark: #43A047;
+    --secondary-color: #8BC34A;
+    --secondary-color-dark: #7CB342;
+
+    /* Цвета текста */
+    --text-primary: #1f2937;
+    --text-secondary: #6b7280;
+
+    /* Цвета фона */
+    --background-color: #ffffff;
+    --background-secondary: #f9fafb;
+    --background-tertiary: #f3f4f6;
+
+    /* Цвета границ */
+    --border-color: #e5e7eb;
+
+    /* Цвета состояний */
+    --error-color: #ef4444;
+    --error-color-dark: #dc2626;
+    --success-color: #10b981;
+    --success-color-dark: #059669;
+    --warning-color: #f59e0b;
+    --warning-color-dark: #d97706;
+
+    /* Тени */
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
+    --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.1);
+
+    /* Скругления */
+    --border-radius-sm: 4px;
+    --border-radius-md: 8px;
+    --border-radius-lg: 12px;
+    --border-radius-xl: 16px;
+    --border-radius-full: 9999px;
+
+    /* Отступы */
+    --spacing-xs: 4px;
+    --spacing-sm: 8px;
+    --spacing-md: 16px;
+    --spacing-lg: 24px;
+    --spacing-xl: 32px;
+
+    /* Размеры шрифтов */
+    --font-size-xs: 12px;
+    --font-size-sm: 14px;
+    --font-size-md: 16px;
+    --font-size-lg: 18px;
+    --font-size-xl: 24px;
+    --font-size-2xl: 32px;
+
+    /* Анимации */
+    --transition-fast: 0.2s ease;
+    --transition-normal: 0.3s ease;
+    --transition-slow: 0.5s ease;
+} 

@@ -1,0 +1,56 @@
+{
+  "stats": {
+    "healthStats": {
+      "healthy": 2,
+      "needsAttention": 1,
+      "problems": 1
+    },
+    "typeDistribution": {
+      "indoor": 5,
+      "outdoor": 3,
+      "succulent": 2
+    },
+    "activityStats": {
+      "daily": [
+        {
+          "label": "Пн",
+          "watering": 3,
+          "fertilizing": 0
+        },
+        {
+          "label": "Вт",
+          "watering": 2,
+          "fertilizing": 1
+        },
+        {
+          "label": "Ср",
+          "watering": 4,
+          "fertilizing": 0
+        },
+        {
+          "label": "Чт",
+          "watering": 1,
+          "fertilizing": 2
+        },
+        {
+          "label": "Пт",
+          "watering": 3,
+          "fertilizing": 0
+        },
+        {
+          "label": "Сб",
+          "watering": 0,
+          "fertilizing": 1
+        },
+        {
+          "label": "Вс",
+          "watering": 2,
+          "fertilizing": 0
+        }
+      ],
+      "weekly": [],
+      "monthly": [],
+      "yearly": []
+    }
+  }
+} 

@@ -1,0 +1,46 @@
+{
+  "plants": [
+    {
+      "id": "2",
+      "name": "Монстера деликатесная",
+      "latinName": "Monstera deliciosa",
+      "type": "indoor",
+      "lightRequirement": "medium",
+      "wateringFrequency": "weekly",
+      "image": "/data/images/monstera.jpg",
+      "notes": "Любит опрыскивания и высокую влажность. Листья поворачиваются к свету, поэтому горшок лучше не вращать. Воздушные корни можно направлять в почву.",
+      "status": "healthy",
+      "lastWatered": "2025-09-14T10:00:00.000Z",
+      "nextWatering": "2025-09-21T10:00:00.000Z",
+      "createdAt": "2025-05-01T10:00:00.000Z"
+    },
+    {
+      "id": "6346fcb1-0e3f-4878-b9dd-c74d2a773a8b",
+      "name": "Эхеверия агавовидная",
+      "latinName": "Echeveria agavoides",
+      "type": "succulent",
+      "lightRequirement": "high",
+      "wateringFrequency": "biweekly",
+      "lastWatered": "2025-09-17T09:42:33.822Z",
+      "nextWatering": "2025-09-30T09:42:33.822Z",
+      "notes": "Не терпит перелива. Вода не должна попадать в розетку, это может вызвать гниение. Зимой полив почти прекратить.",
+      "status": "needs_attention",
+      "createdAt": "2025-09-17T09:49:09.352Z",
+      "image": "/data/images/982ceb3d-ecc8-403b-8ff4-b64d0651ee03.jpg"
+    },
+    {
+      "id": "504b3361-b414-452e-a5dc-f52c7f1257ee",
+      "name": "Хоста волнистая",
+      "latinName": "Hosta undulata",
+      "type": "outdoor",
+      "lightRequirement": "low",
+      "wateringFrequency": "weekly",
+      "lastWatered": "2025-09-17T09:42:33.822Z",
+      "nextWatering": "2025-09-20T09:42:33.822Z",
+      "notes": "Отличное растение для тенистых уголков сада. Быстро разрастается. Слизни и улитки — главные вредители.",
+      "status": "problems",
+      "createdAt": "2025-09-17T09:50:27.213Z",
+      "image": "/data/images/162aa41b-766a-4ba9-923b-f75c73ad6279.jpeg"
+    }
+  ]
+}

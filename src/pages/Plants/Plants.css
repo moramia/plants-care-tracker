@@ -1,0 +1,224 @@
+@import '../../styles/variables.css';
+
+.plants-page {
+    padding: var(--spacing-lg) 0; /* Убираем боковые отступы, max-width будет управлять выравниванием */
+    max-width: 1200px; /* Ширина контента */
+    margin: 0 auto;
+    background-color: var(--background-primary); /* Светло-серый фон страницы */
+    min-height: calc(100vh - 64px - 60px); /* Учитываем примерную высоту хедера и футера */
+    box-sizing: border-box; /* Учитываем padding в общей ширине */
+}
+
+.plants-header {
+    margin-bottom: var(--spacing-xl);
+    padding: 0 var(--spacing-lg); /* Добавляем боковые отступы для заголовка */
+}
+
+.plants-header h1 {
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin: 0;
+}
+
+.plants-controls-container {
+    background-color: white;
+    border-radius: var(--border-radius-md); /* Чуть менее скругленные углы, как в прототипе */
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    padding: var(--spacing-md) var(--spacing-lg); /* Отступы внутри контейнера */
+    margin-bottom: var(--spacing-lg);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: var(--spacing-md);
+}
+
+.plants-controls {
+    display: flex;
+    gap: var(--spacing-md); /* Отступ между поиском и фильтрами/сортировкой */
+    flex-grow: 1; /* Позволяем этому блоку занимать доступное место */
+    flex-wrap: wrap; /* Перенос элементов на новую строку при необходимости */
+    align-items: center; /* Выравнивание элементов по центру */
+}
+
+.search-box {
+    position: relative;
+    flex-grow: 1; /* Позволяем поиску растягиваться */
+    min-width: 200px;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 10px 12px 10px 36px; /* Отступы с учетом иконки */
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius-sm); /* Скругление меньше */
+    background-color: white; /* Белый фон поля, как в прототипе */
+    font-size: 14px;
+    color: var(--text-primary);
+    transition: all 0.2s ease;
+}
+
+.search-box input:focus {
+    outline: none;
+    border-color: var(--primary-color); /* Цвет рамки при фокусе */
+    box-shadow: 0 0 0 2px rgba(76, 175, 80, 0.2); /* Тень при фокусе */
+}
+
+.search-box .ri-search-line {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--text-secondary); /* Цвет иконки */
+    font-size: 16px;
+}
+
+.search-box input::placeholder {
+    color: var(--text-secondary);
+}
+
+/* Стили для кнопки очистки поиска */
+.search-box input::-webkit-search-cancel-button {
+    -webkit-appearance: none;
+    appearance: none;
+    height: 16px;
+    width: 16px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%236b7280' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cline x1='18' y1='6' x2='6' y2='18'%3E%3C/line%3E%3Cline x1='6' y1='6' x2='18' y2='18'%3E%3C/line%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: center;
+    cursor: pointer;
+    transition: var(--transition-normal);
+}
+
+.search-box input::-webkit-search-cancel-button:hover {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%231f2937' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cline x1='18' y1='6' x2='6' y2='18'%3E%3C/line%3E%3Cline x1='6' y1='6' x2='18' y2='18'%3E%3C/line%3E%3C/svg%3E");
+}
+
+.filters {
+    display: flex;
+    gap: var(--spacing-sm); /* Отступ между фильтрами и сортировкой */
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.filters select {
+    padding: 10px 30px 10px 12px; /* Отступы с учетом кастомной стрелки */
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius-sm); /* Скругление меньше */
+    background-color: white; /* Белый фон поля */
+    font-size: 14px;
+    color: var(--text-primary);
+    min-width: 150px; /* Минимальная ширина */
+    cursor: pointer;
+    transition: all 0.2s ease;
+    appearance: none; /* Скрываем стандартную стрелку */
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%236b7280' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 10px center; /* Позиция кастомной стрелки */
+    background-size: 16px;
+}
+
+.filters select:hover {
+    border-color: var(--primary-color);
+}
+
+.filters select:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 2px rgba(76, 175, 80, 0.2);
+}
+
+.add-plant-button {
+    padding: 10px 20px; /* Отступы кнопки */
+    background-color: var(--primary-color); /* Зеленый фон */
+    color: white;
+    border: none;
+    border-radius: var(--border-radius-sm); /* Скругление меньше */
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    gap: 8px; /* Отступ между иконкой и текстом */
+    flex-shrink: 0; /* Запрещаем кнопке сжиматься */
+}
+
+.add-plant-button i {
+     font-size: 16px;
+}
+
+.plants-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); /* Сетка карточек */
+    gap: var(--spacing-lg);
+    padding: 0 var(--spacing-lg); /* Боковые отступы для сетки */
+}
+
+@media (max-width: 768px) {
+    .plants-page {
+        padding: var(--spacing-md) 0;
+    }
+
+    .plants-header {
+        padding: 0 var(--spacing-md);
+    }
+
+    .plants-controls-container {
+        flex-direction: column;
+        align-items: stretch;
+        padding: var(--spacing-md);
+    }
+
+    .plants-controls {
+        flex-direction: column;
+        gap: var(--spacing-sm);
+    }
+
+    .search-box input, 
+    .filters select, 
+    .add-plant-button {
+        width: 100%;
+    }
+
+    .filters {
+        flex-direction: column;
+        gap: var(--spacing-sm);
+    }
+
+    .plants-grid {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-md);
+        padding: 0 var(--spacing-md);
+    }
+}
+
+/* Общие стили для загрузки и ошибок */
+.loading,
+.error {
+    text-align: center;
+    padding: var(--spacing-xl);
+    color: var(--text-secondary);
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+.loading::after {
+    content: '';
+    width: 24px;
+    height: 24px;
+    border: 3px solid var(--text-secondary);
+    border-top-color: transparent;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+} 

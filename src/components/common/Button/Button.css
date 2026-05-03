@@ -1,0 +1,83 @@
+@import '../../../styles/variables.css';
+
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: var(--border-radius-md);
+    font-size: var(--font-size-sm);
+    font-weight: 500;
+    cursor: pointer;
+    transition: var(--transition-normal);
+}
+
+.button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.button i {
+    font-size: 1.2em;
+}
+
+/* Variants */
+.button--primary {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.button--primary:hover {
+    background-color: var(--primary-color-dark);
+}
+
+.button--secondary {
+    background-color: var(--background-tertiary);
+    color: var(--text-primary);
+}
+
+.button--secondary:hover {
+    background-color: var(--border-color);
+}
+
+.button--text {
+    background: none;
+    color: var(--primary-color);
+    padding: 0.5rem;
+}
+
+.button--text:hover {
+    background-color: var(--primary-color-light);
+}
+
+.button--outline {
+    background-color: transparent;
+    border: 1px solid #e5e7eb;
+    color: #1f2937;
+}
+
+.button--outline:hover:not(:disabled) {
+    background-color: #f9fafb;
+}
+
+.button--danger {
+    background-color: #ef4444;
+    color: white;
+}
+
+.button--danger:hover:not(:disabled) {
+    background-color: #dc2626;
+}
+
+/* Sizes */
+.button--small {
+    padding: 0.5rem 1rem;
+    font-size: var(--font-size-xs);
+}
+
+.button--large {
+    padding: 1rem 2rem;
+    font-size: var(--font-size-md);
+} 

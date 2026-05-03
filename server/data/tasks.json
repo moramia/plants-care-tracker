@@ -1,0 +1,112 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "plantId": "1",
+      "plantName": "Монстера",
+      "type": "watering",
+      "date": "2024-03-22T10:00:00.000Z",
+      "time": "09:00",
+      "repeat": "weekly",
+      "notes": "Полить растение",
+      "isCompleted": false
+    },
+    {
+      "id": "2",
+      "plantId": "2",
+      "plantName": "Фикус",
+      "type": "watering",
+      "date": "2024-03-21T15:00:00.000Z",
+      "time": "15:00",
+      "repeat": "weekly",
+      "notes": "Полить растение",
+      "isCompleted": true
+    },
+    {
+      "id": "5b8a332a-0f96-4981-97ca-b4c7af867fce",
+      "plantId": "1",
+      "plantName": "Фикус Бенджамина",
+      "type": "pruning",
+      "date": "2025-06-07T14:57:29.197Z",
+      "time": "12:00",
+      "isCompleted": false,
+      "repeat": "none"
+    },
+    {
+      "id": "77513cfe-66a2-4773-be4d-7a1d49d1a533",
+      "plantId": "2",
+      "plantName": "Монстера",
+      "type": "watering",
+      "date": "2025-06-04T15:04:07.872Z",
+      "time": "10:07",
+      "isCompleted": false,
+      "repeat": "none"
+    },
+    {
+      "id": "32e877dc-151b-4fd5-90bd-9824b8f38dc2",
+      "plantId": "6346fcb1-0e3f-4878-b9dd-c74d2a773a8b",
+      "plantName": "Эхеверия агавовидная",
+      "type": "fertilizing",
+      "date": "2025-09-17T10:16:47.888Z",
+      "time": "15:00",
+      "isCompleted": false,
+      "repeat": "none",
+      "createdAt": "2025-09-17T10:17:34.739Z"
+    },
+    {
+      "id": "84dc8614-1115-4f81-bd91-701226074d76",
+      "plantId": "fef1e988-969c-4d1a-a220-1d7c1ddb3f60",
+      "plantName": "Замиокулькас",
+      "type": "watering",
+      "date": "2025-09-17T10:16:47.888Z",
+      "time": "12:00",
+      "isCompleted": false,
+      "repeat": "none",
+      "createdAt": "2025-09-17T10:18:54.102Z"
+    },
+    {
+      "id": "d6cb2cb3-933f-4fe4-8c47-6b05e7008ae0",
+      "plantId": "6346fcb1-0e3f-4878-b9dd-c74d2a773a8b",
+      "plantName": "Эхеверия агавовидная",
+      "type": "pruning",
+      "date": "2025-09-17T12:39:11.060Z",
+      "time": "18:00",
+      "isCompleted": false,
+      "repeat": "none",
+      "createdAt": "2025-09-17T12:45:55.002Z"
+    },
+    {
+      "id": "751f5a0a-9afc-417e-a869-2eee6a75604a",
+      "plantId": "6346fcb1-0e3f-4878-b9dd-c74d2a773a8b",
+      "plantName": "Эхеверия агавовидная",
+      "type": "watering",
+      "date": "2026-05-03T20:44:42.943Z",
+      "time": "12:00",
+      "isCompleted": false,
+      "repeat": "none",
+      "createdAt": "2026-05-03T20:44:54.690Z"
+    },
+    {
+      "id": "22293248-f8b2-46b3-850e-24337c2ab7fe",
+      "plantId": "2",
+      "plantName": "Монстера деликатесная",
+      "type": "watering",
+      "date": "2026-05-03T20:45:03.266Z",
+      "time": "12:00",
+      "isCompleted": false,
+      "repeat": "none",
+      "createdAt": "2026-05-03T20:45:39.058Z"
+    },
+    {
+      "id": "037bdd53-ef9a-40f1-92e6-5f5ea6bcc9f8",
+      "plantId": "6346fcb1-0e3f-4878-b9dd-c74d2a773a8b",
+      "plantName": "Эхеверия агавовидная",
+      "type": "watering",
+      "date": "2026-05-20T20:45:42.437Z",
+      "time": "12:00",
+      "isCompleted": true,
+      "repeat": "none",
+      "createdAt": "2026-05-03T20:46:00.523Z"
+    }
+  ]
+}
